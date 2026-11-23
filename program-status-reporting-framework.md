@@ -186,16 +186,17 @@ The short version is intentionally plain text so it survives a paste into any to
 
 ## Reporting an AI Workstream
 
-AI work breaks some of the usual reporting habits. Three adjustments:
+AI work breaks some of the usual reporting habits. Four adjustments:
 
 - **Report reuse, not usage.** Logins and prompt counts rise under any mandate, whether or not the work changed. Report how many people came back to the same workflow and what it replaced.
 - **Report the spread, not one run.** The same AI task run twice gives different results. An accuracy or quality figure from a single run is an anecdote. Run it several times and report the range alongside the average.
 - **An AI-drafted status must say what it did not read.** If a model summarized channels, tickets or documents into the report, state its coverage: which sources it read, which it skipped or truncated, and the time window. A confident summary of half the inputs reads exactly like a summary of all of them.
+- **Tag where each number came from.** Mark each figure as measured (read from the system of record), owner-reported, or AI-summarized and not yet checked. The tag costs a word and tells the reader how far to trust the line. It matters most when AI drafts the report, because a checked figure and an unchecked one look the same on the page.
 
 *The reasoning behind the first of these, reuse over usage, is in [TPM craft notes](https://github.com/ChefPlex/learning-notes/blob/main/tpm-craft-notes.md).*
 
 ---
 
-*Version 1.0. Propose changes via pull request.*
+*Version 1.1: adds the source tag on each figure. Propose changes via pull request.*
 
 *Part of the [ChefPlex TPM portfolio](https://github.com/ChefPlex/tpm-templates/blob/main/PORTFOLIO-GUIDE.md). Maintained by [Eric White](https://www.linkedin.com/in/edwhite). Licensed under [CC BY 4.0](LICENSE).*
