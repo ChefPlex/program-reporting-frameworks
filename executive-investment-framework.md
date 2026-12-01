@@ -143,6 +143,8 @@ Executive investment reporting should show:
 
 **Decisions needed.** If the executive approved an investment, they have an obligation to clear blockers. Make it easy for them to do that by naming the specific decisions needed and by when.
 
+**Close against the thesis.** When the program closes, report the final number against the target the investment case set. Name any scope the sponsor formally closed under the done-enough rule, so the funded case ends with a decision on record.
+
 ---
 
 ## Common Mistakes in Security Investment Cases

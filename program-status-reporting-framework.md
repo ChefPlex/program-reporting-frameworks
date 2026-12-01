@@ -125,6 +125,8 @@ Match the cadence to the program velocity and stakeholder needs. There is no uni
 
 The cadence should reflect the rate at which the program state meaningfully changes. A weekly report that says the same thing every week is noise. A bi-weekly report that misses a critical status change is a problem.
 
+When the program closes, send one last report: every workstream 🔵, what was handed over and to whom, and a link to the close-out report and lessons learned.
+
 ---
 
 ## Executive vs. Operational Reporting
